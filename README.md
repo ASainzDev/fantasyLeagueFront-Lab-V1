@@ -7,7 +7,7 @@
 ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![daisyUI](https://img.shields.io/badge/daisyUI-5A0EF8?style=for-the-badge&logo=daisyui&logoColor=white)
 
-Proyecto Intermodular de una Liga Fantasy completa, abarcando desde el modelado de la Base de Datos hasta el desarrollo del Backend y Frontend.
+After finishing the grade on Web Apps Development, I started learning more stuff about Angular and Typescript. So the purposse of this repository and project is to implement new features and keep improving and implementing every new aspect I learn.
 
 > **⚠️ Nota de arquitectura:** Este proyecto está dividido en dos repositorios para separar las responsabilidades del cliente y del servidor:
 > - 🖥️ **[Repositorio Frontend (FantasyLeagueFront)](https://github.com/Paablorivero/FantasyLeagueFront)**
@@ -20,7 +20,8 @@ Proyecto Intermodular de una Liga Fantasy completa, abarcando desde el modelado 
 2. [Tecnologías](#-tecnologías)
 3. [Estructura del Proyecto](#-estructura-del-proyecto)
 4. [Instalación y Configuración](#-instalación-y-configuración)
-5. [API Externa](#-api-externa)
+5. [API Externa](#-api-externa)  
+6. [Front Lab Start](#beggining)
 
 ---
 
@@ -73,3 +74,9 @@ A continuación se detalla la organización de los directorios en ambos reposito
  ┣ 📂 .idea/                # Archivos de configuración del IDE (ej: WebStorm/IntelliJ).
  ┣ 📂 LFBack/               # Código fuente principal de la API / Backend en TypeScript.
  ┗ 📜 README.md             # Documentación principal.
+ ```
+## Front Lab Start
+
+I cloned the repository, removed its origin on Github and create a new repo on the platform, keeping the original work we did for the project untouched.
+
+The I created the branch structure to start working, refactoring and reestructuring the project in a more modern way.
